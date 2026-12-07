@@ -1,8 +1,8 @@
 # Derbi Senja
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-Make%20the%20best%20soccer%20game-orange)](https://make.fun/bounty/best-soccer-game-20261207-1600?ref=tbzznm8v)
-[![rank](https://img.shields.io/badge/rank-aiming%20for%20%231-blue)](https://make.fun/bounty/best-soccer-game-20261207-1600?ref=tbzznm8v)
-[![reward](https://img.shields.io/badge/reward-%24100%20USDC-green)](https://make.fun/bounty/best-soccer-game-20261207-1600?ref=tbzznm8v)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/bede328/derbi-senja/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/bede328/derbi-senja/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 **Derbi Senja** — laga sepak bola 5 lawan 5 di Stadion Senja: Senja FC melawan Bayu FC.
 Pertandingan penuh 90 detik (jam 00:00–90:00) dengan operan, tembakan melambung,
